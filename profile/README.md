@@ -13,7 +13,7 @@ Open-source software you run yourself, on your own server. Your data stays yours
 
 | | |
 |---|---|
-| **[OwnMail](https://github.com/ownlabs-dev/ownmail)** | Your own mail server in one Go program, with mailboxes AI agents can use. Mail for your own domains, calendars and contacts, guided DNS records, two-factor sign-in, encrypted backups and updates on a click. AGPL-3.0. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ownmail-icon-light.svg"><img src="assets/ownmail-icon-dark.svg" alt="" width="32" height="32"></picture><br>**[OwnMail](https://github.com/ownlabs-dev/ownmail)** | Your own mail server in one Go program, with mailboxes AI agents can use. Mail for your own domains, calendars and contacts, guided DNS records, two-factor sign-in, encrypted backups and updates on a click. AGPL-3.0. |
 
 ### Building blocks
 
