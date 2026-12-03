@@ -1,4 +1,11 @@
-## OwnLabs
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ownlabs-icon-light.svg">
+    <img src="assets/ownlabs-icon-dark.svg" alt="OwnLabs" width="72" height="72">
+  </picture>
+</p>
+
+<h2 align="center">OwnLabs</h2>
 
 Open-source software you run yourself, on your own server. Your data stays yours, and leaving is always possible: everything here is free software you can host, fork and change.
 
