@@ -21,10 +21,10 @@ Small Go libraries the products are built on. Each one works on its own in your 
 
 | | |
 |---|---|
-| **[sesam](https://github.com/danielgtmn/sesam)** | Authentication you embed in your Go app: users, sessions and sign-in plugins, stored in your own database. |
-| **[ablage](https://github.com/danielgtmn/ablage)** | Typed repositories for Go on SQLite, Postgres and memory, with tenant scopes, soft delete and optimistic concurrency. |
-| **[panzerschrank](https://github.com/danielgtmn/panzerschrank)** | Encrypt small secrets for your Go app's database: the key outside the database, each secret bound to its name. |
-| **[depot](https://github.com/danielgtmn/depot)** | Store named blobs in S3, on SFTP (e.g. a Hetzner Storage Box) or in a local directory, behind one small interface. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sesam-icon-light.svg"><img src="assets/sesam-icon-dark.svg" alt="" width="32" height="32"></picture><br>**[sesam](https://github.com/danielgtmn/sesam)** | Authentication you embed in your Go app: users, sessions and sign-in plugins, stored in your own database. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ablage-icon-light.svg"><img src="assets/ablage-icon-dark.svg" alt="" width="32" height="32"></picture><br>**[ablage](https://github.com/danielgtmn/ablage)** | Typed repositories for Go on SQLite, Postgres and memory, with tenant scopes, soft delete and optimistic concurrency. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/panzerschrank-icon-light.svg"><img src="assets/panzerschrank-icon-dark.svg" alt="" width="32" height="32"></picture><br>**[panzerschrank](https://github.com/danielgtmn/panzerschrank)** | Encrypt small secrets for your Go app's database: the key outside the database, each secret bound to its name. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/depot-icon-light.svg"><img src="assets/depot-icon-dark.svg" alt="" width="32" height="32"></picture><br>**[depot](https://github.com/danielgtmn/depot)** | Store named blobs in S3, on SFTP (e.g. a Hetzner Storage Box) or in a local directory, behind one small interface. |
 
 ### Get involved
 
