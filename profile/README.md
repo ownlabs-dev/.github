@@ -1,0 +1,26 @@
+## OwnLabs
+
+Open-source software you run yourself, on your own server. Your data stays yours, and leaving is always possible: everything here is free software you can host, fork and change.
+
+### Products
+
+| | |
+|---|---|
+| **[OwnMail](https://github.com/ownlabs-dev/ownmail)** | Your own mail server in one Go program, with mailboxes AI agents can use. Mail for your own domains, calendars and contacts, guided DNS records, two-factor sign-in, encrypted backups and updates on a click. AGPL-3.0. |
+
+### Building blocks
+
+Small Go libraries the products are built on. Each one works on its own in your app.
+
+| | |
+|---|---|
+| **[sesam](https://github.com/danielgtmn/sesam)** | Authentication you embed in your Go app: users, sessions and sign-in plugins, stored in your own database. |
+| **[ablage](https://github.com/danielgtmn/ablage)** | Typed repositories for Go on SQLite, Postgres and memory, with tenant scopes, soft delete and optimistic concurrency. |
+| **[panzerschrank](https://github.com/danielgtmn/panzerschrank)** | Encrypt small secrets for your Go app's database: the key outside the database, each secret bound to its name. |
+| **[depot](https://github.com/danielgtmn/depot)** | Store named blobs in S3, on SFTP (e.g. a Hetzner Storage Box) or in a local directory, behind one small interface. |
+
+### Get involved
+
+- Questions and ideas: the Discussions of each project.
+- Bugs: the issues of each project.
+- Security problems: please report them privately through the **Security** tab of the project ("Report a vulnerability"), never in a public issue.
