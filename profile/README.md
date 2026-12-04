@@ -26,6 +26,7 @@ Small Go libraries the products are built on. Each one works on its own in your 
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ablage-icon-light.svg"><img src="assets/ablage-icon-dark.svg" alt="" width="32" height="32"></picture><br>**[ablage](https://github.com/ownlabs-dev/ablage)** | Typed repositories for Go on SQLite, Postgres and memory, with tenant scopes, soft delete and optimistic concurrency. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/panzerschrank-icon-light.svg"><img src="assets/panzerschrank-icon-dark.svg" alt="" width="32" height="32"></picture><br>**[panzerschrank](https://github.com/ownlabs-dev/panzerschrank)** | Encrypt small secrets for your Go app's database: the key outside the database, each secret bound to its name. |
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/depot-icon-light.svg"><img src="assets/depot-icon-dark.svg" alt="" width="32" height="32"></picture><br>**[depot](https://github.com/ownlabs-dev/depot)** | Store named blobs in S3, on SFTP (e.g. a Hetzner Storage Box) or in a local directory, behind one small interface. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/dnsprovider-icon-light.svg"><img src="assets/dnsprovider-icon-dark.svg" alt="" width="32" height="32"></picture><br>**[dnsprovider](https://github.com/ownlabs-dev/dnsprovider)** | Read and change DNS records at Hetzner, Cloudflare, deSEC and INWX from Go, behind one interface, with a plan of the changes first. |
 
 ### Get involved
 
