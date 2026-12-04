@@ -14,6 +14,7 @@ Open-source software you run yourself, on your own server. Your data stays yours
 | | |
 |---|---|
 | <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ownmail-icon-light.svg"><img src="assets/ownmail-icon-dark.svg" alt="" width="32" height="32"></picture><br>**[OwnMail](https://github.com/ownlabs-dev/ownmail)** | Your own mail server in one Go program, with mailboxes AI agents can use. Mail for your own domains, calendars and contacts, guided DNS records, two-factor sign-in, encrypted backups and updates on a click. AGPL-3.0. |
+| <picture><source media="(prefers-color-scheme: dark)" srcset="assets/owncms-icon-light.svg"><img src="assets/owncms-icon-dark.svg" alt="" width="32" height="32"></picture><br>**[OwnCMS](https://github.com/ownlabs-dev/owncms)** | A content management system built for AI programs first, in one Go program on your own server. **Early stage:** it runs, signs people in and gives AI programs access with access tokens; sites, content types and entries come next. AGPL-3.0. |
 
 ### Building blocks
 
